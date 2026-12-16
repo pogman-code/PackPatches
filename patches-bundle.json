@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-16T09:49:44",
-  "description": "## 1.0.0 (2026-12-16)\n\n### ✨ New Features\n\n* **deliveries:** add patch to fix Amazon sign in ([fc12f2b](https://github.com/pogman-code/PackPatches/commit/fc12f2b46dc8de23bd437c615808a50af455a91f))\n* **deliveries:** add patch to fix Amazon tracking ([71dcc0e](https://github.com/pogman-code/PackPatches/commit/71dcc0e284e50659eb7418d24addc563f5a9536a))\n* **deliveries:** add patch to fix settings lost on restart ([ec8591b](https://github.com/pogman-code/PackPatches/commit/ec8591b31c26a05491f00f94ae93386bf79837f9))",
-  "download_url": "https://github.com/pogman-code/PackPatches/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-12-16T09:54:15",
+  "description": "## [1.1.0-dev.1](https://github.com/pogman-code/PackPatches/compare/v1.0.0...v1.1.0-dev.1) (2026-12-16)\n\n### ✨ New Features\n\n* **deliveries:** add patch to fix Amazon sign in ([a14fece](https://github.com/pogman-code/PackPatches/commit/a14fecefb4da498eecef47cb046dac44faf1ad1f))\n* **deliveries:** add patch to fix Amazon tracking ([17b8468](https://github.com/pogman-code/PackPatches/commit/17b846812a5d0239b297eaad8de30808c359d37c))\n* **deliveries:** add patch to fix settings lost on restart ([af88307](https://github.com/pogman-code/PackPatches/commit/af88307edf543dc27357890e40d6367c84d0fa35))",
+  "download_url": "https://github.com/pogman-code/PackPatches/releases/download/v1.1.0-dev.1/patches-1.1.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.0.0",
+  "version": "1.1.0-dev.1",
   "public_key": "XiVyLfQDZqpxaKhCa+gYrlXCCwfpbHUbFyuAX+b682A="
 }
