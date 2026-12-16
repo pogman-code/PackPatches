@@ -1,3 +1,10 @@
+## [1.1.0-dev.2](https://github.com/pogman-code/PackPatches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-16)
+
+### 🐛 Bug Fixes
+
+* restore Colis Privé tracking ([e81e670](https://github.com/pogman-code/PackPatches/commit/e81e67050134bc1b0a5d52ac6867603af2ad7ff1))
+* restore DPD France tracking ([07da786](https://github.com/pogman-code/PackPatches/commit/07da786ed67ba28bf1389fe349f0c2fb083bd2f5))
+
 ## [1.1.0-dev.1](https://github.com/pogman-code/PackPatches/compare/v1.0.0...v1.1.0-dev.1) (2026-12-16)
 
 ### ✨ New Features
