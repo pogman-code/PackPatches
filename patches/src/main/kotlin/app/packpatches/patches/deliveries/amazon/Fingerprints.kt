@@ -15,3 +15,26 @@ object AmazonCheckLoginFingerprint : Fingerprint(
         string("/ap/signin")
     )
 )
+
+/**
+ * Adds the packages of an Amazon order from its order details page, keyed by the itemId of their tracking link.
+ */
+object AmazonOrderPackagesFingerprint : Fingerprint(
+    returnType = "V",
+    parameters = listOf("L", "L", "Ljava/util/Date;", "I", "L", "L"),
+    filters = listOf(
+        string("shipment-top-row"),
+        string("itemId")
+    )
+)
+
+/**
+ * Returns the tracking link of an Amazon package.
+ */
+object AmazonTrackingLinkFingerprint : Fingerprint(
+    returnType = "Ljava/lang/String;",
+    parameters = listOf("L", "I", "Ljava/lang/String;"),
+    filters = listOf(
+        string("/progress-tracker/package/?itemId=")
+    )
+)
