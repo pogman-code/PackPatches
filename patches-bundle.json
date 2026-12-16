@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-16T09:35:56",
-  "description": "## [1.0.0-dev.2](https://github.com/pogman-code/PackPatches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-16)\n\n### ✨ New Features\n\n* **deliveries:** add patch to fix Amazon sign in ([a14fece](https://github.com/pogman-code/PackPatches/commit/a14fecefb4da498eecef47cb046dac44faf1ad1f))",
-  "download_url": "https://github.com/pogman-code/PackPatches/releases/download/v1.0.0-dev.2/patches-1.0.0-dev.2.mpp",
+  "created_at": "2026-12-16T09:38:16",
+  "description": "## [1.0.0-dev.3](https://github.com/pogman-code/PackPatches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-16)\n\n### ✨ New Features\n\n* **deliveries:** add patch to fix Amazon tracking ([17b8468](https://github.com/pogman-code/PackPatches/commit/17b846812a5d0239b297eaad8de30808c359d37c))",
+  "download_url": "https://github.com/pogman-code/PackPatches/releases/download/v1.0.0-dev.3/patches-1.0.0-dev.3.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.2",
+  "version": "1.0.0-dev.3",
   "public_key": "XiVyLfQDZqpxaKhCa+gYrlXCCwfpbHUbFyuAX+b682A="
 }
