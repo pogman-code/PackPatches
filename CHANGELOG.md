@@ -1,3 +1,9 @@
+## [1.0.0-dev.3](https://github.com/pogman-code/PackPatches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-16)
+
+### ✨ New Features
+
+* **deliveries:** add patch to fix Amazon tracking ([17b8468](https://github.com/pogman-code/PackPatches/commit/17b846812a5d0239b297eaad8de30808c359d37c))
+
 ## [1.0.0-dev.2](https://github.com/pogman-code/PackPatches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-16)
 
 ### ✨ New Features
