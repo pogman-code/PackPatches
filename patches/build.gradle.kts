@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.packpatches"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "PackPatches"
+        description = "Patches for Deliveries Package Tracker"
+        source = "git@github.com:pogman-code/PackPatches.git"
+        author = "pogman-code"
+        contact = "https://github.com/pogman-code/PackPatches/issues"
+        website = "https://github.com/pogman-code/PackPatches"
         license = "GPLv3"
     }
 }
@@ -35,6 +34,9 @@ dependencies {
 
     // Android API level 26 is the minimum API the patches are compiled for (see buildAndroid).
     signature(libs.android.api.signature) { artifact { type = "signature" } }
+
+    testImplementation(kotlin("test"))
+    testImplementation(libs.kotlinx.coroutines.core)
 }
 
 animalsniffer {
@@ -119,4 +121,10 @@ tasks {
     publish {
         dependsOn("generatePatchesList")
     }
+}
+
+tasks.test {
+    useJUnitPlatform()
+    // Path to the original APK the patches are tested against, see README.
+    environment("DELIVERIES_APK", System.getenv("DELIVERIES_APK") ?: "")
 }
