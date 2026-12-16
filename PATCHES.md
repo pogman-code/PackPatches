@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.1** (`dev`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.2** (`dev`) · **2 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -10,6 +10,7 @@
 
 | Patch | Details |
 |---|---|
+| **Fix Amazon sign in** | Fixes the sign in of Amazon accounts, which Amazon changed to a two step sign in. |
 | **Fix settings lost on restart** | Saves settings to disk before the app restarts itself. Without this, a setting that restarts the app (such as developer logging) is lost when the restart confirmation dialog was dismissed with "Do not show again". |
 
 ---
