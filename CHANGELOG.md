@@ -1,3 +1,11 @@
+## 1.0.0 (2026-12-16)
+
+### ✨ New Features
+
+* **deliveries:** add patch to fix Amazon sign in ([fc12f2b](https://github.com/pogman-code/PackPatches/commit/fc12f2b46dc8de23bd437c615808a50af455a91f))
+* **deliveries:** add patch to fix Amazon tracking ([71dcc0e](https://github.com/pogman-code/PackPatches/commit/71dcc0e284e50659eb7418d24addc563f5a9536a))
+* **deliveries:** add patch to fix settings lost on restart ([ec8591b](https://github.com/pogman-code/PackPatches/commit/ec8591b31c26a05491f00f94ae93386bf79837f9))
+
 ## [1.0.0-dev.3](https://github.com/pogman-code/PackPatches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-16)
 
 ### ✨ New Features
