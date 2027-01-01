@@ -8,7 +8,7 @@ gummy-bears = "0.16.0"
 # Same version as the runtime dependency of morphe-patcher.
 kotlinx-coroutines = "1.10.2"
 junit = "4.13.2"
-json = "20250517"
+json = "20261213"
 
 [libraries]
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
